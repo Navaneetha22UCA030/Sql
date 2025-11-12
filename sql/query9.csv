@@ -1,0 +1,356 @@
+"Job Title","Years of Professional Experience in Field",Total_Compensation
+Accountant,0,40973455
+Accountant,1,27084322
+Accountant,2,38767519
+Accountant,3,29371160
+Accountant,4,62134130
+Accountant,5,28764297
+Accountant,6,37602847
+Accountant,7,6436407
+Accountant,8,5659080
+Accountant,9,36084495
+Accountant,11,1057310
+Accountant,12,24224906
+Accountant,15,9021829
+Accountant,17,24508918
+Accountant,18,26594450
+Accountant,19,10420811
+Accountant,20,11227595
+Accountant,25,10158533
+"Business Analyst",0,48235802
+"Business Analyst",1,48113157
+"Business Analyst",2,26568074
+"Business Analyst",3,24227912
+"Business Analyst",4,18367703
+"Business Analyst",5,24175364
+"Business Analyst",6,25304039
+"Business Analyst",8,13586735
+"Business Analyst",9,12093868
+"Business Analyst",10,10429919
+"Business Analyst",11,7839949
+"Business Analyst",12,6348204
+"Business Analyst",14,14106026
+"Business Analyst",17,28195298
+"Business Analyst",18,30315061
+"Business Analyst",19,8963193
+"Business Analyst",20,13251894
+"Business Analyst",23,4940147
+"Business Analyst",24,12422493
+"Business Analyst",25,8314945
+"Data Analyst",0,42044092
+"Data Analyst",1,5494567
+"Data Analyst",2,7977596
+"Data Analyst",3,18030531
+"Data Analyst",4,41158623
+"Data Analyst",5,46235587
+"Data Analyst",6,15738835
+"Data Analyst",7,34104994
+"Data Analyst",9,11456997
+"Data Analyst",10,13833798
+"Data Analyst",11,4999427
+"Data Analyst",12,12160803
+"Data Analyst",13,5040188
+"Data Analyst",15,410194
+"Data Analyst",17,7163338
+"Data Analyst",18,9981033
+"Data Analyst",20,18467234
+"Data Analyst",25,8731298
+"Data Scientist",0,73980145
+"Data Scientist",1,14079543
+"Data Scientist",2,7649054
+"Data Scientist",3,8210562
+"Data Scientist",4,14983604
+"Data Scientist",5,24604054
+"Data Scientist",6,33837500
+"Data Scientist",7,12926109
+"Data Scientist",8,25610696
+"Data Scientist",9,6530519
+"Data Scientist",10,11631094
+"Data Scientist",11,2542037
+"Data Scientist",12,4053264
+"Data Scientist",13,138561
+"Data Scientist",15,19783877
+"Data Scientist",16,15867267
+"Data Scientist",17,22427641
+"Data Scientist",18,68266591
+"Data Scientist",20,13361844
+"Data Scientist",22,16989340
+"Data Scientist",25,9307900
+Developer,0,64179022
+Developer,1,11302489
+Developer,2,24784053
+Developer,3,12027194
+Developer,4,1929553
+Developer,5,11819010
+Developer,6,37996481
+Developer,7,50508375
+Developer,8,25940603
+Developer,9,21696041
+Developer,10,848486
+Developer,11,6360484
+Developer,12,11923975
+Developer,13,7340522
+Developer,14,10782826
+Developer,15,14446434
+Developer,18,16617733
+Developer,20,145524336
+Developer,25,20267133
+"DevOps Engineer",0,19815776
+"DevOps Engineer",3,5764322
+"DevOps Engineer",4,23268092
+"DevOps Engineer",5,21814053
+"DevOps Engineer",6,16865564
+"DevOps Engineer",7,6329287
+"DevOps Engineer",8,17502597
+"DevOps Engineer",9,15408500
+"DevOps Engineer",10,4540971
+"DevOps Engineer",12,10987006
+"DevOps Engineer",13,13161101
+"DevOps Engineer",14,821797
+"DevOps Engineer",15,3736898
+"DevOps Engineer",16,10228668
+"DevOps Engineer",17,3903592
+"DevOps Engineer",18,15814328
+"DevOps Engineer",20,13396246
+"DevOps Engineer",22,4637916
+"DevOps Engineer",23,2914717
+"DevOps Engineer",24,7405234
+"DevOps Engineer",25,206124
+Doctor,0,24138049
+Doctor,1,8900172
+Doctor,2,52819362
+Doctor,3,24656391
+Doctor,4,35346197
+Doctor,5,29448781
+Doctor,6,40048664
+Doctor,7,8588053
+Doctor,8,14813018
+Doctor,9,11022644
+Doctor,10,24209856
+Doctor,12,2639771
+Doctor,14,6889359
+Doctor,15,19613812
+Doctor,16,17373381
+Doctor,18,4008737
+Doctor,19,1211966
+Doctor,20,9320609
+Doctor,25,16208645
+"HR Manager",0,25738748
+"HR Manager",1,12517560
+"HR Manager",2,10084693
+"HR Manager",3,16373597
+"HR Manager",4,26030144
+"HR Manager",5,21868682
+"HR Manager",6,13859632
+"HR Manager",7,17964157
+"HR Manager",8,3464012
+"HR Manager",9,13641293
+"HR Manager",11,3861708
+"HR Manager",12,18555843
+"HR Manager",15,5067612
+"HR Manager",20,30571637
+"HR Manager",23,801415
+"HR Manager",25,2570998
+Nurse,0,52253575
+Nurse,1,15279277
+Nurse,2,19223924
+Nurse,3,18024766
+Nurse,4,30158063
+Nurse,5,27665142
+Nurse,6,5959484
+Nurse,7,21353458
+Nurse,8,11545607
+Nurse,9,29059942
+Nurse,10,52870607
+Nurse,12,8587641
+Nurse,13,7448504
+Nurse,14,8908237
+Nurse,15,31652723
+Nurse,20,25810307
+Nurse,23,12616607
+Nurse,25,11816130
+"Product Manager",0,31424101
+"Product Manager",1,15348318
+"Product Manager",2,12985203
+"Product Manager",3,39864095
+"Product Manager",4,64054619
+"Product Manager",5,21152576
+"Product Manager",6,37763460
+"Product Manager",7,11597782
+"Product Manager",8,61603745
+"Product Manager",9,15083808
+"Product Manager",10,30443367
+"Product Manager",11,3772974
+"Product Manager",12,27503279
+"Product Manager",15,10077618
+"Product Manager",16,5017831
+"Product Manager",17,1651017
+"Product Manager",18,17857324
+"Product Manager",20,5954725
+"Product Manager",23,896481
+"Product Manager",24,2092799
+"Product Manager",25,13450957
+Professor,0,41233799
+Professor,1,6492815
+Professor,2,23050382
+Professor,3,14097518
+Professor,4,51775588
+Professor,5,32565784
+Professor,6,9755437
+Professor,7,4892061
+Professor,8,6522614
+Professor,9,12889111
+Professor,10,12811802
+Professor,12,5510500
+Professor,13,7529170
+Professor,14,4095388
+Professor,15,10741166
+Professor,16,845472
+Professor,18,16114313
+Professor,19,9663883
+Professor,20,504908
+Professor,23,11796912
+Professor,25,1316888
+"Project Manager",0,31544443
+"Project Manager",1,39457157
+"Project Manager",2,10255779
+"Project Manager",3,9237483
+"Project Manager",4,27332897
+"Project Manager",5,1521141
+"Project Manager",6,24580761
+"Project Manager",7,22989650
+"Project Manager",8,7938549
+"Project Manager",9,23034211
+"Project Manager",10,7854811
+"Project Manager",12,9718211
+"Project Manager",13,7821902
+"Project Manager",14,14615735
+"Project Manager",15,13035223
+"Project Manager",17,8695706
+"Project Manager",18,23004706
+"Project Manager",20,13879407
+"Project Manager",24,7219592
+"Project Manager",25,10540688
+"QA Engineer",0,26706342
+"QA Engineer",1,11301905
+"QA Engineer",2,15908419
+"QA Engineer",3,25459646
+"QA Engineer",4,15948031
+"QA Engineer",5,14756617
+"QA Engineer",6,6467309
+"QA Engineer",7,6922124
+"QA Engineer",8,47840912
+"QA Engineer",9,22206425
+"QA Engineer",10,8265660
+"QA Engineer",12,12327501
+"QA Engineer",13,10395324
+"QA Engineer",15,24032999
+"QA Engineer",17,2616258
+"QA Engineer",18,735759
+"QA Engineer",19,1433664
+"QA Engineer",20,1175257
+"QA Engineer",22,812692
+"QA Engineer",23,4222222
+"QA Engineer",24,6482601
+"QA Engineer",25,624917
+"S/W Engineer",0,40214879
+"S/W Engineer",1,25961352
+"S/W Engineer",2,34571594
+"S/W Engineer",3,4453671
+"S/W Engineer",4,27633528
+"S/W Engineer",5,22435759
+"S/W Engineer",6,16179399
+"S/W Engineer",7,14544874
+"S/W Engineer",8,10887737
+"S/W Engineer",9,22032227
+"S/W Engineer",10,967376
+"S/W Engineer",12,44799241
+"S/W Engineer",13,7266679
+"S/W Engineer",14,8956952
+"S/W Engineer",15,10648859
+"S/W Engineer",16,7748906
+"S/W Engineer",18,24907077
+"S/W Engineer",19,8656012
+"S/W Engineer",20,38929407
+"S/W Engineer",22,21358554
+"S/W Engineer",24,10688521
+"S/W Engineer",25,32702087
+"Sales Executive",0,30570593
+"Sales Executive",1,29396961
+"Sales Executive",2,29244952
+"Sales Executive",3,17758789
+"Sales Executive",4,23711498
+"Sales Executive",5,18235512
+"Sales Executive",6,2508937
+"Sales Executive",7,3024467
+"Sales Executive",8,9020209
+"Sales Executive",9,34757470
+"Sales Executive",10,5626640
+"Sales Executive",11,10405905
+"Sales Executive",12,7488291
+"Sales Executive",13,12282018
+"Sales Executive",14,10827978
+"Sales Executive",15,22888959
+"Sales Executive",17,11318958
+"Sales Executive",19,8422003
+"Sales Executive",20,24631599
+"Sales Executive",22,1745517
+"Sales Executive",25,6513935
+"Software Engineer",0,38479819
+"Software Engineer",1,4623422
+"Software Engineer",2,17778431
+"Software Engineer",3,6920120
+"Software Engineer",4,4258481
+"Software Engineer",5,12408981
+"Software Engineer",6,12559714
+"Software Engineer",8,15835652
+"Software Engineer",9,11774909
+"Software Engineer",10,10926032
+"Software Engineer",12,8027756
+"Software Engineer",14,8807609
+"Software Engineer",15,30321093
+"Software Engineer",16,9573630
+"Software Engineer",17,4155350
+"Software Engineer",20,7709590
+"Software Engineer",24,5239563
+"Software Engineer",25,16190509
+"System Administrator",0,30985057
+"System Administrator",1,6879936
+"System Administrator",2,29970129
+"System Administrator",3,18855571
+"System Administrator",4,28260961
+"System Administrator",5,21261857
+"System Administrator",6,45333583
+"System Administrator",7,15241090
+"System Administrator",8,14833212
+"System Administrator",9,32573424
+"System Administrator",10,4938250
+"System Administrator",12,29564117
+"System Administrator",15,23090403
+"System Administrator",16,2585843
+"System Administrator",17,9704198
+"System Administrator",18,3472774
+"System Administrator",20,5910797
+"System Administrator",22,618265
+"System Administrator",25,5076356
+Teacher,0,25490720
+Teacher,1,8849527
+Teacher,2,101843303
+Teacher,3,33160321
+Teacher,4,9081430
+Teacher,5,11476894
+Teacher,6,40513997
+Teacher,7,16672370
+Teacher,8,34375678
+Teacher,9,55484079
+Teacher,10,24357673
+Teacher,11,5077813
+Teacher,13,9470112
+Teacher,14,638282
+Teacher,15,26451646
+Teacher,16,6910868
+Teacher,17,5250325
+Teacher,18,11518925
+Teacher,22,947573
+Teacher,23,6320685
+Teacher,25,11948061

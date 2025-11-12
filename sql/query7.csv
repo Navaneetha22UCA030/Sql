@@ -1,0 +1,308 @@
+City,Industry,Average_Salary
+"Abu Dhabi",Banking,5956698.7500
+Amsterdam,Banking,6392301.4286
+Austin,Banking,6970055.0000
+Belfast,Banking,7801039.3333
+Berlin,Banking,5789943.5000
+Boston,Banking,12421040.5000
+Brisbane,Banking,5970071.3333
+Buffalo,Banking,596734.0000
+Cardiff,Banking,5142083.0000
+Chennai,Banking,3457785.5000
+Dallas,Banking,1749491.0000
+Dubai,Banking,7432043.0000
+Edinburgh,Banking,4809420.0000
+Frankfurt,Banking,7224684.0000
+London,Banking,7771189.0000
+Montreal,Banking,15154806.0000
+Munich,Banking,3619122.5000
+Mysore,Banking,3010370.0000
+"New Delhi",Banking,6976083.0000
+Nice,Banking,9273647.0000
+Ottawa,Banking,1770308.0000
+Paris,Banking,929705.0000
+Rotterdam,Banking,6877040.8571
+"San Francisco",Banking,136976.0000
+Seattle,Banking,4674303.5000
+Singapore,Banking,6104650.2222
+Sydney,Banking,5034273.3333
+Toronto,Banking,8263198.0000
+Vancouver,Banking,8532009.8000
+"Abu Dhabi",Consulting,8564043.5000
+Amsterdam,Consulting,8274940.5000
+Belfast,Consulting,7241898.0000
+Berlin,Consulting,5745678.0000
+Boston,Consulting,735695.0000
+Brisbane,Consulting,10263128.2500
+Cardiff,Consulting,5268790.5000
+Coimbatore,Consulting,2158697.0000
+Dubai,Consulting,5285647.6000
+Edinburgh,Consulting,6600268.0000
+Frankfurt,Consulting,5456857.0000
+Hyderabad,Consulting,5448689.0000
+London,Consulting,8386877.0000
+Melbourne,Consulting,4970677.5000
+Montreal,Consulting,9330336.0000
+Mumbai,Consulting,5544609.0000
+Munich,Consulting,8084852.0000
+Nice,Consulting,2918979.2500
+Ottawa,Consulting,889821.0000
+Paris,Consulting,5705586.2500
+Pune,Consulting,8352496.0000
+Rotterdam,Consulting,4348287.2857
+"San Francisco",Consulting,3561656.0000
+Seattle,Consulting,5652435.5000
+Singapore,Consulting,7853411.8000
+Sydney,Consulting,4353398.0000
+Vancouver,Consulting,5119832.3333
+"Abu Dhabi",Education,4027052.0000
+Amsterdam,Education,6129154.2857
+Austin,Education,12727373.0000
+Belfast,Education,5740703.7500
+Bengaluru,Education,4904443.0000
+Berlin,Education,3196181.5000
+Boston,Education,9370098.7500
+Brisbane,Education,3923350.0000
+Buffalo,Education,4525150.0000
+Cardiff,Education,8596214.0000
+Coimbatore,Education,598179.0000
+Dallas,Education,5754760.3333
+Dubai,Education,4354581.2500
+Edinburgh,Education,9243390.0000
+Frankfurt,Education,2589033.7500
+Hyderabad,Education,10848210.5000
+London,Education,3509898.0000
+"Los Angeles",Education,11294190.5000
+Madurai,Education,10420494.0000
+Melbourne,Education,4032738.8000
+Montreal,Education,4096687.0000
+Mumbai,Education,5815502.0000
+Munich,Education,3609881.5000
+Mysore,Education,5554980.5000
+"New Delhi",Education,1668530.5000
+"New York City",Education,5213947.0000
+Nice,Education,3467195.5000
+Paris,Education,6759975.3333
+Pune,Education,7015410.5000
+Rotterdam,Education,6102037.0000
+"San Francisco",Education,3460840.0000
+Seattle,Education,2123420.6667
+Singapore,Education,5285077.0714
+Sydney,Education,7299234.0000
+Toronto,Education,7742055.0000
+Vancouver,Education,6115555.4000
+"Abu Dhabi",Finance,3401846.2500
+Amsterdam,Finance,6969970.6667
+Austin,Finance,94952.0000
+Belfast,Finance,7935543.3333
+Bengaluru,Finance,5366248.0000
+Berlin,Finance,8748160.0000
+Boston,Finance,3890222.0000
+Brisbane,Finance,7925942.0000
+Buffalo,Finance,4058922.0000
+Cardiff,Finance,7312979.0000
+Dubai,Finance,4668760.0000
+Frankfurt,Finance,8590496.0000
+Hyderabad,Finance,6443457.0000
+London,Finance,11569877.0000
+Madurai,Finance,137219800.0000
+Manchester,Finance,5107085.5000
+Melbourne,Finance,10679741.0000
+Montreal,Finance,7823372.5000
+Mumbai,Finance,6018077.0000
+Munich,Finance,5325403.0000
+Mysore,Finance,4665793.0000
+"New Delhi",Finance,4114991.5000
+"New York City",Finance,13624137.0000
+Nice,Finance,5654039.7143
+Ottawa,Finance,3766675.0000
+Paris,Finance,6957775.6000
+Pune,Finance,5380093.0000
+Rotterdam,Finance,3843402.0000
+"San Francisco",Finance,949073.0000
+Seattle,Finance,7310750.6000
+Singapore,Finance,4945846.0000
+Sydney,Finance,4052302.6667
+Toronto,Finance,8995882.0000
+Vancouver,Finance,5414494.0000
+"Abu Dhabi",Government,7314354.7500
+Amsterdam,Government,2176262.0000
+Belfast,Government,6830217.6667
+Berlin,Government,8157528.0000
+Brisbane,Government,5383038.4286
+Cardiff,Government,5798317.3333
+Dallas,Government,6193397.5000
+Dubai,Government,3822355.0000
+Edinburgh,Government,5697121.5000
+Frankfurt,Government,8979992.0000
+Hyderabad,Government,7223679.0000
+"Los Angeles",Government,549996.0000
+Manchester,Government,3881871.0000
+Melbourne,Government,5520449.2500
+Munich,Government,9472536.0000
+"New Delhi",Government,5896036.0000
+"New York City",Government,8936533.0000
+Nice,Government,388787.0000
+Ottawa,Government,7485858.5000
+Paris,Government,10681409.0000
+Pune,Government,6639758.0000
+Rotterdam,Government,5173617.0000
+Singapore,Government,6014826.4286
+Sydney,Government,455800.0000
+Toronto,Government,7261310.6667
+Vancouver,Government,10271069.5000
+"Abu Dhabi",Healthcare,4573492.8000
+Amsterdam,Healthcare,6734130.5000
+Belfast,Healthcare,4715072.2000
+Bengaluru,Healthcare,7006199.7143
+Berlin,Healthcare,3959790.2500
+Boston,Healthcare,6584168.0000
+Brisbane,Healthcare,6695602.0000
+Buffalo,Healthcare,5666768.3333
+Cardiff,Healthcare,9813135.2500
+Coimbatore,Healthcare,10187949.0000
+Dallas,Healthcare,8445039.0000
+Dubai,Healthcare,3924017.1667
+Edinburgh,Healthcare,1862053.3333
+Frankfurt,Healthcare,4445028.8000
+Hyderabad,Healthcare,5979524.5000
+London,Healthcare,11290453.0000
+"Los Angeles",Healthcare,1029393.0000
+Melbourne,Healthcare,3187477.1250
+Montreal,Healthcare,5635180.0000
+Mumbai,Healthcare,3937795.5000
+Munich,Healthcare,5202691.0000
+"New Delhi",Healthcare,7457181.5000
+"New York City",Healthcare,2273251.6667
+Nice,Healthcare,12861403.3000
+Ottawa,Healthcare,8249739.6667
+Paris,Healthcare,6126705.7500
+Pune,Healthcare,12808602.5000
+Rotterdam,Healthcare,5424415.3846
+Seattle,Healthcare,4804814.4000
+Singapore,Healthcare,6928110.5556
+Sydney,Healthcare,5853605.5000
+Toronto,Healthcare,7211472.0000
+Vancouver,Healthcare,8618943.5000
+"Abu Dhabi","Information Technology",5701185.4286
+Amsterdam,"Information Technology",6258310.1429
+Austin,"Information Technology",1746397.0000
+Belfast,"Information Technology",4307855.6250
+Bengaluru,"Information Technology",9078059.5000
+Berlin,"Information Technology",6125241.0000
+Boston,"Information Technology",5480593.0000
+Brisbane,"Information Technology",5544782.7000
+Buffalo,"Information Technology",2568679.7500
+Cardiff,"Information Technology",6116195.6667
+Chennai,"Information Technology",6022255.0000
+Coimbatore,"Information Technology",3944134.0000
+Dallas,"Information Technology",7406624.0000
+Dubai,"Information Technology",5829800.7333
+Edinburgh,"Information Technology",7199750.6667
+Frankfurt,"Information Technology",6497089.3333
+Hyderabad,"Information Technology",6643595.8000
+"Los Angeles","Information Technology",9371212.0000
+Madurai,"Information Technology",4699004.0000
+Manchester,"Information Technology",4158588.5000
+Melbourne,"Information Technology",3627636.1250
+Montreal,"Information Technology",6073224.2500
+Mumbai,"Information Technology",7115031.0000
+Munich,"Information Technology",8167803.6000
+Mysore,"Information Technology",3674007.0000
+"New Delhi","Information Technology",4063345.7500
+"New York City","Information Technology",5677543.5000
+Nice,"Information Technology",5398797.6000
+Ottawa,"Information Technology",3472206.8000
+Paris,"Information Technology",4517021.0625
+Pune,"Information Technology",6560690.0000
+Rotterdam,"Information Technology",5986406.6154
+"San Francisco","Information Technology",7987361.0000
+"San Jose","Information Technology",7469916.0000
+Seattle,"Information Technology",3417173.0000
+Singapore,"Information Technology",5068457.1579
+Sydney,"Information Technology",6319455.2500
+Toronto,"Information Technology",22894569.3333
+Vancouver,"Information Technology",4222328.7500
+"Abu Dhabi",Manufacturing,3459830.7500
+Belfast,Manufacturing,10097376.0000
+Bengaluru,Manufacturing,1053460.0000
+Berlin,Manufacturing,4927002.3333
+Brisbane,Manufacturing,8183862.5000
+Cardiff,Manufacturing,5936503.0000
+Dubai,Manufacturing,5864181.5000
+Edinburgh,Manufacturing,9107848.0000
+Frankfurt,Manufacturing,8682478.0000
+Hyderabad,Manufacturing,3623946.0000
+London,Manufacturing,2539935.0000
+"Los Angeles",Manufacturing,10651376.0000
+Melbourne,Manufacturing,4514701.2500
+Montreal,Manufacturing,7191123.0000
+Mumbai,Manufacturing,961527.5000
+Munich,Manufacturing,6313015.0000
+"New York City",Manufacturing,4215316.0000
+Nice,Manufacturing,7151393.0000
+Paris,Manufacturing,8563897.0000
+Rotterdam,Manufacturing,4808873.0000
+"San Francisco",Manufacturing,890445.0000
+"San Jose",Manufacturing,3229844.0000
+Seattle,Manufacturing,5990578.0000
+Singapore,Manufacturing,4912334.1667
+Sydney,Manufacturing,3937666.5000
+Toronto,Manufacturing,3955626.5000
+Vancouver,Manufacturing,827595.0000
+"Abu Dhabi",Retail,2993021.2500
+Amsterdam,Retail,6316621.5000
+Bengaluru,Retail,4995547.3333
+Berlin,Retail,5689181.0000
+Boston,Retail,6643768.6667
+Brisbane,Retail,7389149.0000
+Buffalo,Retail,8086186.6667
+Cardiff,Retail,6165578.3333
+Coimbatore,Retail,7965295.5000
+Dubai,Retail,4715685.2500
+Edinburgh,Retail,10314765.0000
+Frankfurt,Retail,10034332.7500
+Hyderabad,Retail,4159388.0000
+Madurai,Retail,5635809.0000
+Manchester,Retail,5374111.0000
+Melbourne,Retail,6604946.6667
+Montreal,Retail,6332167.0000
+Munich,Retail,7243272.7500
+Mysore,Retail,665818.0000
+"New Delhi",Retail,4398007.0000
+"New York City",Retail,3888959.0000
+Nice,Retail,6565530.8000
+Paris,Retail,5350602.0000
+Rotterdam,Retail,1281442.0000
+"San Jose",Retail,4154358.0000
+Singapore,Retail,7738275.5000
+Toronto,Retail,4794492.0000
+Vancouver,Retail,3305763.0000
+"Abu Dhabi",Telecom,12381121.5000
+Amsterdam,Telecom,6536532.0000
+Bengaluru,Telecom,6495064.5000
+Berlin,Telecom,8085001.5000
+Boston,Telecom,7641766.3333
+Brisbane,Telecom,7722102.0000
+Cardiff,Telecom,1694619.5000
+Dallas,Telecom,9361758.0000
+Dubai,Telecom,3604135.5000
+Edinburgh,Telecom,6203227.0000
+Frankfurt,Telecom,4686014.5000
+Hyderabad,Telecom,10938221.0000
+London,Telecom,3471405.0000
+Melbourne,Telecom,3286621.0000
+Montreal,Telecom,8456090.0000
+Mumbai,Telecom,1614940.0000
+"New Delhi",Telecom,4658630.6667
+Nice,Telecom,6338261.6667
+Ottawa,Telecom,5346112.0000
+Paris,Telecom,7530100.5000
+Pune,Telecom,7645666.0000
+Rotterdam,Telecom,2315266.5000
+"San Francisco",Telecom,12989336.0000
+"San Jose",Telecom,15559574.0000
+Seattle,Telecom,4290013.5000
+Singapore,Telecom,7898879.0000
+Toronto,Telecom,3856667.0000
+Vancouver,Telecom,4720887.0000
